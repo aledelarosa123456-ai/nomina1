@@ -24,7 +24,7 @@ android {
     buildFeatures { compose = true }
 }
 
-kotin {
+kotlin {
    compilerOptions {
        jvmTarget.set(org.jetbrains.kotlin.grandle.dsl.JvmTarget.JVM_17)
     }
