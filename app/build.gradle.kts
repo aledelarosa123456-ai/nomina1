@@ -21,13 +21,14 @@ android {
        targetCompatibility = JavaVersion.VERSION_17
     }
 
-    kotlinOptions {
-        jvmTatget = "17"
-    }
-
     buildFeatures { compose = true }
 }
 
+kotin {
+   compilerOptions {
+       jvmTarget.set(org.jetbrains.kotlin.grandle.dsl.JvmTarget.JVM_17)
+    }
+}
 dependencies {
     val composeBom = platform("androidx.compose:compose-bom:2024.12.01")
     implementation(composeBom)
