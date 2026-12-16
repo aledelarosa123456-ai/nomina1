@@ -24,7 +24,7 @@ android {
     buildFeatures { compose = true }
 }
 
-kotlin {
+tasks.withType<org.jetbrains.kotlin.gradle.tasks.KotlinCompile>().configureEach {
    compilerOptions {
        jvmTarget.set(org.jetbrains.kotlin.grandle.dsl.JvmTarget.JVM_17)
     }
